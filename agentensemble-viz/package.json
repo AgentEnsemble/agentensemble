@@ -30,17 +30,17 @@
     "compile:linux-x64": "npm run build && npm run embed && bun build --compile --target=bun-linux-x64 cli.js --outfile agentensemble-viz"
   },
   "dependencies": {
-    "@dagrejs/dagre": "^3.1.3",
+    "@dagrejs/dagre": "^3.1.4",
     "@xyflow/react": "^12.12.1",
-    "react-resizable-panels": "^4.24.1",
-    "react-router-dom": "^7.18.6"
+    "react-resizable-panels": "^4.24.3",
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "jsdom": "^30.1.3",
@@ -48,8 +48,8 @@
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.2.1",
     "typescript": "^5.4.5",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "react": ">=18",
