@@ -8,7 +8,7 @@ pluginManagement {
     // their own classpath; aligning the versions here prevents compatibility errors.
     plugins {
         id("com.vanniktech.maven.publish") version "0.37.0"
-        id("com.diffplug.spotless") version "8.11.0"
+        id("com.diffplug.spotless") version "8.12.0"
         id("net.ltgt.errorprone") version "5.2.0"
     }
 }
